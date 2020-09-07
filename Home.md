@@ -2,4 +2,4 @@ Welcome to the CritterCatcher wiki!
 
 Database schema:
 
-![](https://imgur.com/a/bIGhF5X)
+![schema](https://i.ibb.co/q776pxz/Critter-Catcher-Schema-2.png)
